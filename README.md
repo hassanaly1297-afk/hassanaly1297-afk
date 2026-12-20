@@ -3,35 +3,33 @@
 **Teaching Assistant — Assiut University, Faculty of Commerce**  
 **MSc in Financial Engineering**
 
-I work at the intersection of accounting, financial engineering, data science, and academic research. My focus is on reproducible financial analysis, financial reporting quality, quantitative methods, and the use of AI in finance.
+I focus on the intersection of accounting, quantitative finance and data science, with an emphasis on reproducible financial research and the Egyptian capital market.
 
 ## Research interests
 
-- Accounting, auditing, financial reporting, and earnings quality
-- Financial engineering, quantitative finance, and financial econometrics
-- Data science and machine learning in financial research
-- Artificial intelligence in accounting and finance
-- Egyptian capital markets, corporate governance, and digital transformation
+| Area | Focus |
+| --- | --- |
+| Accounting and auditing | Financial reporting quality, earnings quality and corporate governance |
+| Financial engineering | Quantitative finance, financial econometrics and investment research |
+| Data science | Financial analytics, machine learning and AI in accounting |
+| Digital transformation | Financial information systems and research workflows |
 
-## Featured open-source project
+## Featured project: [NileFinReports](https://github.com/hassanaly1297-afk/NileFinReports)
 
-**[NileFinReports](https://github.com/hassanaly1297-afk/NileFinReports)** — a local-first financial statement research toolkit for traceable evidence, reproducible analysis, and research data management, with a focus on Egyptian corporate financial reports. Private research datasets and third-party reports remain separate from the public software.
+An open-source, local-first toolkit for collecting and organizing financial reports, recording document provenance, and supporting reproducible financial statement research.
 
-- [Release candidate and installation packages](https://github.com/hassanaly1297-afk/NileFinReports/releases/tag/v2.0.0rc13)
-- [English documentation](https://github.com/hassanaly1297-afk/NileFinReports#readme) · [Arabic documentation](https://github.com/hassanaly1297-afk/NileFinReports/blob/main/README_AR.md)
-- [Academic citation](https://github.com/hassanaly1297-afk/NileFinReports/blob/main/CITATION.cff) · [Automated checks](https://github.com/hassanaly1297-afk/NileFinReports/actions)
+**Explore:** [Installation and usage](https://github.com/hassanaly1297-afk/NileFinReports#readme) · [العربية](https://github.com/hassanaly1297-afk/NileFinReports/blob/main/README_AR.md) · [Releases](https://github.com/hassanaly1297-afk/NileFinReports/releases)
 
-The software is a research prerelease. OCR and extracted financial values require independent source review.
+**Assess:** [Benchmark and limitations](https://github.com/hassanaly1297-afk/NileFinReports/blob/main/docs/BENCHMARK.md) · [Test and CI evidence](https://github.com/hassanaly1297-afk/NileFinReports/actions) · [Academic citation](https://github.com/hassanaly1297-afk/NileFinReports/blob/main/CITATION.cff)
+
+NileFinReports is a research prerelease. OCR-derived figures require verification against the original statement. Private research datasets and third-party reports are not distributed with the software.
 
 ## Technical focus
 
-- Python, pandas, NumPy, and SQLite
-- Statistical modelling, financial ratios, and financial statement analytics
-- Data provenance, reproducible research, and version control
-- Automated testing and documentation
+Python · pandas · NumPy · SQLite · statistical modelling · financial ratios · data provenance · automated testing · version control
 
-## Connect
+## Academic and professional collaboration
 
-[LinkedIn](https://www.linkedin.com/in/hassan-ali-finance/)
+I welcome opportunities to collaborate on accounting research, financial engineering, applied data science, and open-source research software, including international academic and doctoral research opportunities.
 
-I welcome research-oriented collaboration with academics, financial data scientists, and open-source contributors.
+[Connect on LinkedIn](https://www.linkedin.com/in/hassan-ali-finance/)
