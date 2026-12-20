@@ -18,7 +18,7 @@ I focus on the intersection of accounting, quantitative finance and data science
 
 An open-source, local-first toolkit for collecting and organizing financial reports, recording document provenance, and supporting reproducible financial statement research.
 
-**Explore:** [Installation and usage](https://github.com/hassanaly1297-afk/NileFinReports#readme) · [العربية](https://github.com/hassanaly1297-afk/NileFinReports/blob/main/README_AR.md) · [Releases](https://github.com/hassanaly1297-afk/NileFinReports/releases)
+**Explore:** [Documentation website](https://hassanaly1297-afk.github.io/NileFinReports/) · [Installation and usage](https://github.com/hassanaly1297-afk/NileFinReports#readme) · [العربية](https://github.com/hassanaly1297-afk/NileFinReports/blob/main/README_AR.md) · [Releases](https://github.com/hassanaly1297-afk/NileFinReports/releases)
 
 **Assess:** [Benchmark and limitations](https://github.com/hassanaly1297-afk/NileFinReports/blob/main/docs/BENCHMARK.md) · [Test and CI evidence](https://github.com/hassanaly1297-afk/NileFinReports/actions) · [Academic citation](https://github.com/hassanaly1297-afk/NileFinReports/blob/main/CITATION.cff)
 
