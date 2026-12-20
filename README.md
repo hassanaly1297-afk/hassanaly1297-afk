@@ -13,9 +13,15 @@ I work at the intersection of accounting, financial engineering, data science, a
 - Artificial intelligence in accounting and finance
 - Egyptian capital markets, corporate governance, and digital transformation
 
-## Current open-source work
+## Featured open-source project
 
-**NileFinReports** — a local-first financial statement research toolkit for traceable evidence, reproducible analysis, and research data management, with a focus on Egyptian corporate financial reports. Private research datasets and third-party reports remain separate from the public software.
+**[NileFinReports](https://github.com/hassanaly1297-afk/NileFinReports)** — a local-first financial statement research toolkit for traceable evidence, reproducible analysis, and research data management, with a focus on Egyptian corporate financial reports. Private research datasets and third-party reports remain separate from the public software.
+
+- [Release candidate and installation packages](https://github.com/hassanaly1297-afk/NileFinReports/releases/tag/v2.0.0rc12)
+- [English documentation](https://github.com/hassanaly1297-afk/NileFinReports#readme) · [Arabic documentation](https://github.com/hassanaly1297-afk/NileFinReports/blob/main/README_AR.md)
+- [Academic citation](https://github.com/hassanaly1297-afk/NileFinReports/blob/main/CITATION.cff) · [Automated checks](https://github.com/hassanaly1297-afk/NileFinReports/actions)
+
+The software is a research prerelease. OCR and extracted financial values require independent source review.
 
 ## Technical focus
 
